@@ -1,0 +1,6 @@
+{
+  "name": "বাগীশিক উ.মা সংসদ",
+  "description": "বাগীশিক উ.মা সংসদ - দাপ্তরিক ও সাংগঠনিক ম্যানেজমেন্ট সিস্টেম, স্কুল পরিচালনা, শিক্ষার্থী, শিক্ষক, সদস্য, ইভেন্ট এবং হিসাব-নিকাশ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
